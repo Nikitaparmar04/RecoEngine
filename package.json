@@ -1,7 +1,8 @@
 {
-  "name": "recommendation-system",
+  "name": "recoengine",
+  "description": "AI-powered product recommendation system built with React and Google Gemini",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
